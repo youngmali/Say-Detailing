@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SAY DETAILING | You say it. We do it.</title>
+    <meta name="description" content="SAY DETAILING — Mobile car detailing in Brampton. You say it. We do it. Quick Clean $60 • Full Detail (Deep Clean) $120. Call/text to book." />
+    <meta name="theme-color" content="#0b1220" />
+
+    <!-- Social preview -->
+    <meta property="og:title" content="SAY DETAILING | You say it. We do it." />
+    <meta property="og:description" content="Mobile car detailing in Brampton. Quick Clean $60 • Full Detail $120. Call/text to book." />
+    <meta property="og:type" content="website" />
+
+    <style>
+        :root{
+          --bg:#070a12;
+          --panel: rgba(255,255,255,.04);
+          --panel2: rgba(0,0,0,.22);
+          --muted:#9aa7bd;
+          --text:#eef3ff;
+          --brand:#35c7ff;
+          --brand2:#8a5bff;
+          --ok:#2ee59d;
+          --warn:#ffd36a;
+          --border: rgba(255,255,255,.10);
+          --shadow: 0 18px 60px rgba(0,0,0,.55);
+          --radius: 18px;
+          --max: 1120px;
+          --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+        }
+        *{box-sizing:border-box}
+        html,body{height:100%}
+        body{
+          margin:0;
+          font-family:var(--font);
+          background:
+            radial-gradient(1200px 700px at 15% 5%, rgba(53,199,255,.14), transparent 55%),
+            radial-gradient(1000px 600px at 85% 15%, rgba(138,91,255,.12), transparent 55%),
+            linear-gradient(180deg, #050711, #070a12 35%, #050711);
+          color:var(--text);
+          line-height:1.55;
+        }
+        a{color:inherit; text-decoration:none}
+        .wrap{max-width:var(--max); margin:0 auto; padding:0 18px}
+        .muted{color:var(--muted); font-weight:650}
+        .small{font-size:12px; color:var(--muted); font-weight:700}
+        .divider{border:0; border-top:1px solid rgba(255,255,255,.08); margin:16px 0}
+        .chip{
+          display:inline-flex; align-items:center; gap:8px;
+          padding:6px 10px; border-radius:999px;
+          border:1px solid rgba(255,255,255,.12);
+          background: rgba(255,255,255,.06);
+          color:var(--muted);
+          font-weight:850; font-size:12px;
+          white-space:nowrap;
+        }
+
+        header{
+          position:sticky; top:0; z-index:50;
+          background: rgba(5,7,17,.55);
+          backdrop-filter: blur(14px);
+          border-bottom: 1px solid rgba(255,255,255,.06);
+        }
+        .nav{
+          display:flex; align-items:center; justify-content:space-between;
+          padding:14px 0; gap:14px;
+        }
+        .brand{
+          display:flex; align-items:center; gap:10px;
+          font-weight:950; letter-spacing:.2px;
+        }
+        .logo{
+          width:40px; height:40px;
+          border-radius:12px;
+          background: linear-gradient(135deg, var(--brand), var(--brand2));
+          display:grid; place-items:center;
+          font-weight:1000;
+          box-shadow: 0 18px 60px rgba(138,91,255,.22);
+          flex:0 0 auto;
+        }
+        .navlinks{
+          display:flex; gap:16px; align-items:center;
+          color:var(--muted);
+          font-weight:850;
+          flex-wrap:wrap;
+          justify-content:flex-end;
+        }
+        .navlinks a:hover{color:var(--text)}
+        .nav .cta{display:flex; gap:10px; align-items:center}
+
+        .btn{
+          display:inline-flex; align-items:center; justify-content:center; gap:10px;
+          border:1px solid var(--border);
+          background: rgba(255,255,255,.06);
+          color:var(--text);
+          padding:12px 16px;
+          border-radius: 999px;
+          font-weight:900;
+          transition:.18s ease;
+          cursor:pointer;
+          user-select:none;
+          backdrop-filter: blur(10px);
+        }
+        .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.10)}
+        .btn.primary{
+          border: none;
+          background: linear-gradient(135deg, var(--brand), var(--brand2));
+          box-shadow: 0 14px 40px rgba(53,199,255,.18);
+        }
+        .btn.primary:hover{filter:brightness(1.05)}
+
+        .pill{
+          display:inline-flex; gap:10px; align-items:center;
+          padding:8px 12px;
+          border:1px solid var(--border);
+          border-radius:999px;
+          background: rgba(255,255,255,.05);
+          color:var(--muted);
+          font-weight:800;
+          font-size:14px;
+        }
+
+        section{padding:34px 0}
+        .sectionTitle{
+          display:flex; align-items:flex-end; justify-content:space-between;
+          gap:14px; flex-wrap:wrap;
+          margin-bottom:14px;
+        }
+        h1{
+          font-size: clamp(34px, 4.5vw, 56px);
+          line-height:1.05;
+          margin:12px 0 14px;
+          letter-spacing:-.9px;
+        }
+        h2{margin:0; font-size:28px; letter-spacing:-.2px}
+        h3{margin:0 0 8px; font-size:18px}
+
+        .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+        .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+        @media (max-width: 980px){
+          .grid2,.grid3{grid-template-columns:1fr}
+          .navlinks{display:none}
+        }
+
+        .card{
+          background: var(--panel);
+          border: 1px solid rgba(255,255,255,.08);
+          border-radius: var(--radius);
+          padding:18px;
+          box-shadow: 0 18px 60px rgba(0,0,0,.35);
+        }
+        .hero{
+          padding:56px 0 22px;
+        }
+        .heroGrid{
+          display:grid;
+          grid-template-columns: 1.2fr .8fr;
+          gap:22px;
+          align-items:stretch;
+        }
+        @media (max-width: 980px){
+          .heroGrid{grid-template-columns:1fr}
+        }
+        .heroCard{
+          background: rgba(255,255,255,.04);
+          border: 1px solid rgba(255,255,255,.08);
+          border-radius: var(--radius);
+          box-shadow: var(--shadow);
+          overflow:hidden;
+        }
+        .heroMedia{padding:18px; display:grid; gap:12px; height:100%}
+        .statRow{display:grid; grid-template-columns: 1fr 1fr; gap:12px}
+        .stat{
+          border: 1px solid rgba(255,255,255,.10);
+          border-radius: 16px;
+          padding:14px;
+          background: rgba(0,0,0,.18);
+        }
+        .stat b{display:block; font-size:18px}
+        .stat span{color:var(--muted); font-weight:700; font-size:13px}
+
+        .mediaBox{
+          border-radius: 16px;
+          border: 1px solid rgba(255,255,255,.10);
+          background:
+            radial-gradient(900px 240px at 30% 20%, rgba(53,199,255,.25), transparent 60%),
+            radial-gradient(700px 220px at 80% 60%, rgba(138,91,255,.22), transparent 60%),
+            linear-gradient(180deg, rgba(255,255,255,.06), rgba(0,0,0,.20));
+          padding:16px;
+          min-height: 170px;
+          display:flex;
+          flex-direction:column;
+          justify-content:space-between;
+        }
+        .mediaBox .tag{
+          display:flex; align-items:center; justify-content:space-between;
+          gap:12px;
+          color:var(--muted);
+          font-weight:850;
+          font-size:13px;
+        }
+        .mediaBox .big{
+          font-size:18px;
+          font-weight:1000;
+          line-height:1.2;
+          margin-top:10px;
+        }
+
+        .list{margin:12px 0 0; padding:0; list-style:none; display:grid; gap:8px}
+        .list li{display:flex; gap:10px; align-items:flex-start; color:var(--muted); font-weight:750}
+        .check{
+          width:20px; height:20px; flex:0 0 auto;
+          border-radius: 6px;
+          background: rgba(46,229,157,.14);
+          border:1px solid rgba(46,229,157,.35);
+          display:grid; place-items:center;
+          margin-top:2px;
+        }
+        .price{display:flex; align-items:baseline; gap:8px; margin:12px 0 6px}
+        .price b{font-size:30px}
+        .badge{
+          display:inline-flex; align-items:center; gap:8px;
+          padding:6px 10px;
+          border-radius:999px;
+          font-weight:900;
+          font-size:12px;
+          border:1px solid rgba(255,255,255,.12);
+          background: rgba(255,255,255,.06);
+          color:var(--muted);
+        }
+        .badge.hot{
+          color:#071018;
+          border:none;
+          background: linear-gradient(135deg, var(--ok), #a1ffcf);
+        }
+        .badge.warn{
+          color:#071018;
+          border:none;
+          background: linear-gradient(135deg, var(--warn), #ffe8a7);
+        }
+
+        /* Gallery */
+        .gallery{
+          display:grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap:14px;
+        }
+        @media (max-width: 980px){ .gallery{grid-template-columns:1fr} }
+        .shot{
+          border-radius: 16px;
+          overflow:hidden;
+          border:1px solid rgba(255,255,255,.10);
+          background: rgba(0,0,0,.20);
+        }
+        .shot img{
+          display:block;
+          width:100%;
+          height:210px;
+          object-fit:cover;
+        }
+        .shot .cap{
+          padding:12px;
+          display:flex;
+          justify-content:space-between;
+          gap:10px;
+          align-items:center;
+          color:var(--muted);
+          font-weight:850;
+          font-size:13px;
+        }
+
+        /* Forms */
+        form{display:grid; gap:10px}
+        label{font-weight:900; font-size:13px; color:var(--muted)}
+        input, textarea, select{
+          width:100%;
+          background: rgba(0,0,0,.22);
+          border:1px solid rgba(255,255,255,.10);
+          color:var(--text);
+          border-radius: 14px;
+          padding:12px 12px;
+          outline:none;
+          font-weight:750;
+        }
+        textarea{min-height:120px; resize:vertical}
+        input:focus, textarea:focus, select:focus{
+          border-color: rgba(53,199,255,.55);
+          box-shadow: 0 0 0 4px rgba(53,199,255,.12);
+        }
+        .twoCol{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+        @media (max-width: 980px){ .twoCol{grid-template-columns:1fr} }
+        .hint{font-size:12px; color:var(--muted); font-weight:750}
+
+        /* Reviews */
+        .stars{letter-spacing:2px; font-weight:1000}
+        .reviewMeta{display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:10px}
+        .reviewTag{
+          display:inline-flex; align-items:center; gap:8px;
+          padding:6px 10px;
+          border-radius:999px;
+          border:1px solid rgba(255,255,255,.12);
+          background: rgba(255,255,255,.06);
+          color:var(--muted);
+          font-weight:850;
+          font-size:12px;
+        }
+
+        /* Sticky call (mobile) */
+        .stickyCall{
+          position:fixed; left: 14px; right: 14px; bottom: 14px; z-index: 60;
+          display:none;
+        }
+        @media (max-width:980px){ .stickyCall{display:block} }
+        .stickyCall .btn{
+          width:100%;
+          padding:14px 18px;
+          font-size:16px;
+          box-shadow: 0 18px 60px rgba(0,0,0,.45)
+        }
+
+        footer{
+          padding:24px 0 92px;
+          border-top:1px solid rgba(255,255,255,.08);
+          color:var(--muted);
+        }
+
+        html{scroll-behavior:smooth}
+    </style>
+</head>
+
+<body>
+<header>
+    <div class="wrap">
+        <div class="nav">
+            <div class="brand" aria-label="SAY DETAILING">
+                <div class="logo" aria-hidden="true">SD</div>
+                <div>
+                    <div>SAY DETAILING</div>
+                    <div style="color:var(--muted); font-weight:850; font-size:12px">You say it. We do it.</div>
+                </div>
+            </div>
+
+            <nav class="navlinks" aria-label="Primary navigation">
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#beforeafter">Before/After</a>
+                <a href="#area">Service Area</a>
+                <a href="#request">Request</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="cta">
+                <a class="btn" id="callTop" href="#">Call</a>
+                <a class="btn primary" href="#request">Request a Wash</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<main>
+    <div class="wrap hero" id="top">
+        <div class="heroGrid">
+            <div>
+                <span class="pill">🚗 Mobile detailing • Brampton • You say it. We do it.</span>
+                <h1>Your car, <span style="background:linear-gradient(135deg,var(--brand),var(--brand2)); -webkit-background-clip:text; background-clip:text; color:transparent;">looking brand new</span> — without you leaving home.</h1>
+                <p class="muted" style="font-size:17px; max-width:65ch">
+                    SAY DETAILING is a mobile detailing team built around one simple promise: <b>You say it. We do it.</b>
+                    Tell us what your car needs — interior, exterior, or a full deep clean — and we’ll show up on time,
+                    bring everything, and deliver a clean you’ll notice immediately.
+                </p>
+
+                <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px; align-items:center">
+                    <a class="btn primary" id="callHero" href="#">📞 Call Now</a>
+                    <a class="btn" href="#pricing">See Pricing</a>
+                    <a class="btn" href="#beforeafter">Before/After</a>
+                    <span class="small">Fast booking • Same-day spots when available</span>
+                </div>
+
+                <div style="margin-top:18px; display:flex; gap:10px; flex-wrap:wrap">
+                    <span class="chip">✅ Honest pricing</span>
+                    <span class="chip">🧼 Interior & exterior</span>
+                    <span class="chip">📍 Brampton only (for now)</span>
+                    <span class="chip">💬 Call or text</span>
+                </div>
+
+                <div class="card" style="margin-top:16px">
+                    <h3 style="margin-bottom:6px">What makes SAY DETAILING different?</h3>
+                    <p class="muted" style="margin:0">
+                        We don’t do rushed, half-clean jobs. We take our time on the details people actually care about:
+                        the spots you touch every day (wheel, console, handles), the corners that collect dust, and the finish
+                        that makes your car feel fresh again. If you want it done properly, you’re in the right place.
+                    </p>
+                </div>
+            </div>
+
+            <div class="heroCard">
+                <div class="heroMedia">
+                    <div class="mediaBox">
+                        <div class="tag">
+                            <span>⭐ Most requested</span>
+                            <span class="badge hot">Full Detail (Deep Clean)</span>
+                        </div>
+                        <div class="big">Deep interior clean + exterior wash & shine — done at your driveway.</div>
+                        <div class="muted" style="font-weight:850; font-size:13px">Brampton only right now • Expanding soon.</div>
+                    </div>
+
+                    <div class="statRow">
+                        <div class="stat">
+                            <b>$60</b>
+                            <span>Quick Clean (Interior OR Exterior)</span>
+                        </div>
+                        <div class="stat">
+                            <b>$120</b>
+                            <span>Full Detail (Deep Clean)</span>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin:0">
+                        <div class="muted" style="font-weight:950; margin-bottom:8px">Fast booking</div>
+                        <div style="display:flex; gap:10px; flex-wrap:wrap">
+                            <a class="btn primary" id="callCard" href="#">📞 Call <span id="phoneDisplayMain1"></span></a>
+                            <a class="btn" href="#request">Request form</a>
+                        </div>
+                        <div class="small" style="margin-top:10px">
+                            Tip: Mention your vehicle type + your area in Brampton for the fastest reply.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="wrap">
+            <div class="sectionTitle">
+                <h2>Services</h2>
+                <div class="muted">Simple options that cover what people actually want.</div>
+            </div>
+
+            <div class="grid3">
+                <div class="card">
+                    <h3>Interior Clean</h3>
+                    <div class="muted">Fresh feel, clean touch points, no dust.</div>
+                    <ul class="list">
+                        <li><span class="check">✓</span> Vacuum seats & floors</li>
+                        <li><span class="check">✓</span> Wipe down dash, doors, console</li>
+                        <li><span class="check">✓</span> Cupholders & tight corners</li>
+                        <li><span class="check">✓</span> Inside windows</li>
+                    </ul>
+                    <div class="divider"></div>
+                    <div class="small">Best for: weekly/bi-weekly maintenance clean.</div>
+                </div>
+
+                <div class="card">
+                    <h3>Exterior Clean</h3>
+                    <div class="muted">Clean paint, wheels, and a proper finish.</div>
+                    <ul class="list">
+                        <li><span class="check">✓</span> Hand wash & dry</li>
+                        <li><span class="check">✓</span> Wheels & tires cleaned</li>
+                        <li><span class="check">✓</span> Outside glass cleaned</li>
+                        <li><span class="check">✓</span> Clean, shiny look</li>
+                    </ul>
+                    <div class="divider"></div>
+                    <div class="small">Best for: salt/dirt buildup and quick refresh.</div>
+                </div>
+
+                <div class="card">
+                    <h3>Full Detail (Deep Clean)</h3>
+                    <div class="muted">Interior + exterior — deeper attention and detail.</div>
+                    <ul class="list">
+                        <li><span class="check">✓</span> Deep interior clean & detail work</li>
+                        <li><span class="check">✓</span> Stain & pet hair attention (as needed)</li>
+                        <li><span class="check">✓</span> Full exterior wash & shine</li>
+                        <li><span class="check">✓</span> Final inspection & touch-ups</li>
+                    </ul>
+                    <div class="divider"></div>
+                    <div class="small">Best for: neglected cars, family cars, “reset” clean.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+        <div class="wrap">
+            <div class="sectionTitle">
+                <h2>Pricing</h2>
+                <div class="muted">Upfront pricing customers can trust.</div>
+            </div>
+
+            <div class="grid3">
+                <div class="card">
+                    <span class="badge">Quick Clean</span>
+                    <h3 style="margin-top:10px">Interior OR Exterior</h3>
+                    <div class="price"><b>$60</b></div>
+
+                    <ul class="list">
+                        <li><span class="check">✓</span> Choose interior OR exterior</li>
+                        <li><span class="check">✓</span> Great for maintenance</li>
+                        <li><span class="check">✓</span> Fast + effective clean</li>
+                    </ul>
+
+                    <div style="margin-top:14px">
+                        <a class="btn primary" id="callPricing1" href="#">📞 Book Quick Clean</a>
+                    </div>
+                </div>
+
+                <div class="card" style="border-color: rgba(53,199,255,.35)">
+                    <span class="badge hot">Most Popular</span>
+                    <h3 style="margin-top:10px">Full Detail (Deep Clean)</h3>
+                    <div class="price"><b>$120</b></div>
+
+                    <ul class="list">
+                        <li><span class="check">✓</span> Deep interior + exterior wash</li>
+                        <li><span class="check">✓</span> More time on details</li>
+                        <li><span class="check">✓</span> Stain/pet hair attention when needed</li>
+                    </ul>
+
+                    <div style="margin-top:14px">
+                        <a class="btn primary" id="callPricing2" href="#">📞 Book Full Detail</a>
+                        <a class="btn" href="#request" style="margin-left:8px">Request form</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <span class="badge warn">Good to know</span>
+                    <h3 style="margin-top:10px">What affects timing?</h3>
+                    <ul class="list">
+                        <li><span class="check">✓</span> Vehicle size (sedan vs SUV)</li>
+                        <li><span class="check">✓</span> Pet hair / heavy stains</li>
+                        <li><span class="check">✓</span> Condition (light vs heavy dirt)</li>
+                    </ul>
+                    <div class="divider"></div>
+                    <div class="small">We’ll confirm before we start — no surprises.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEFORE / AFTER GALLERY -->
+    <section id="beforeafter">
+        <div class="wrap">
+            <div class="sectionTitle">
+                <h2>Before & After</h2>
+                <div class="muted">Placeholder images for now — you’ll replace with your real work.</div>
+            </div>
+
+            <div class="gallery">
+                <!-- Using Unsplash “source” (random). Replace later with your own images. -->
+                <div class="shot">
+                    <img alt="Before interior detailing example" src="https://source.unsplash.com/featured/900x700?car,interior,mess" />
+                    <div class="cap"><span>Before (Interior)</span><span class="chip">Dirty / clutter</span></div>
+                </div>
+
+                <div class="shot">
+                    <img alt="After interior detailing example" src="https://source.unsplash.com/featured/900x700?car,interior,clean" />
+                    <div class="cap"><span>After (Interior)</span><span class="chip">Fresh + clean</span></div>
+                </div>
+
+                <div class="shot">
+                    <img alt="Before exterior wash example" src="https://source.unsplash.com/featured/900x700?dirty,car,exterior" />
+                    <div class="cap"><span>Before (Exterior)</span><span class="chip">Road grime</span></div>
+                </div>
+
+                <div class="shot">
+                    <img alt="After exterior wash example" src="https://source.unsplash.com/featured/900x700?car,exterior,shine" />
+                    <div class="cap"><span>After (Exterior)</span><span class="chip">Shiny finish</span></div>
+                </div>
+
+                <div class="shot">
+                    <img alt="Detailing tools and process" src="https://source.unsplash.com/featured/900x700?car,detailing,tools" />
+                    <div class="cap"><span>Process</span><span class="chip">Attention to detail</span></div>
+                </div>
+
+                <div class="shot">
+                    <img alt="Car detailing close-up" src="https://source.unsplash.com/featured/900x700?car,detailing,cleaning" />
+                    <div class="cap"><span>Close-up</span><span class="chip">Clean touch points</span></div>
+                </div>
+            </div>
+
+            <p class="small" style="margin-top:12px">
+                When you send your real before/after photos, I’ll replace these and make the gallery look even more professional.
+            </p>
+        </div>
+    </section>
+
+    <!-- SERVICE AREA -->
+    <section id="area">
+        <div class="wrap">
+            <div class="sectionTitle">
+                <h2>Service Area</h2>
+                <div class="muted">Focused service = faster booking & better quality.</div>
+            </div>
+
+            <div class="grid2">
+                <div class="card">
+                    <h3>Currently serving</h3>
+                    <p class="muted" style="margin:0">
+                        Right now, SAY DETAILING is serving <b>Brampton only</b>. We want to keep things tight so we can
+                        show up on time and do consistent work without rushing.
+                    </p>
+                    <div class="divider"></div>
+                    <div style="display:flex; gap:10px; flex-wrap:wrap">
+                        <span class="chip">📍 Brampton</span>
+                        <span class="chip">⏱️ Fast booking</span>
+                        <span class="chip">✅ Consistent quality</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Expanding soon</h3>
+                    <p class="muted" style="margin:0">
+                        We plan to expand later as demand grows. If you’re outside Brampton, you can still send a request —
+                        we’ll keep you in mind when we open new areas.
+                    </p>
+                    <div class="divider"></div>
+                    <a class="btn" href="#request">Send a request anyway</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="process">
+        <div class="wrap">
+            <div class="sectionTitle">
+                <h2>How it works</h2>
+                <div class="muted">Simple steps, no confusion.</div>
+            </div>
+
+            <div class="grid3">
+                <div class="card">
+                    <h3>1) Tell us what you want</h3>
+                    <p class="muted" style="margin:0">
+                        Choose Quick Clean or Full Detail, tell us your vehicle type, and give your Brampton area.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>2) We confirm + schedule</h3>
+                    <p class="muted" style="margin:0">
+                        We’ll confirm timing and details. Then we show up ready with supplies & equipment.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>3) You get the clean</h3>
+                    <p class="muted" style="margin:0">
+                        We handle the details. You step into a car that feels clean, fresh, and new again.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REQUEST FORM -->
+    <section id="request">
+        <div class="wrap">
+            <div class="sectionTitle">
+                <h2>Request a wash</h2>
+                <div class="muted">Fill this out — we’ll reply as fast as possible.</div>
+            </div>
+
+            <div class="grid2">
+                <div class="card">
+                    <h3>Quick request form</h3>
+                    <p class="muted" style="margin-top:6px">
+                        This is the easiest way for customers to book without going back and forth.
+                        The more details you add, the faster we can confirm.
+                    </p>
+
+                    <!-- Netlify Form: Request -->
+                    <form name="request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                        <input type="hidden" name="form-name" value="request" />
+                        <p style="display:none">
+                            <label>Don’t fill this out: <input name="bot-field" /></label>
+                        </p>
+
+                        <div class="twoCol">
+                            <div>
+                                <label for="rq_name">Full name</label>
+                                <input id="rq_name" name="name" placeholder="Your name" required />
+                            </div>
+                            <div>
+                                <label for="rq_phone">Phone number</label>
+                                <input id="rq_phone" name="phone" placeholder="(###) ###-####" required />
+                            </div>
+                        </div>
+
+                        <div class="twoCol">
+                            <div>
+                                <label for="rq_service">Service</label>
+                                <select id="rq_service" name="service" required>
+                                    <option value="">Select…</option>
+                                    <option>Quick Clean (Interior)</option>
+                                    <option>Quick Clean (Exterior)</option>
+                                    <option>Full Detail (Deep Clean)</option>
+                                    <option>Not sure (help me choose)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="rq_vehicle">Vehicle type</label>
+                                <select id="rq_vehicle" name="vehicle" required>
+                                    <option value="">Select…</option>
+                                    <option>Sedan</option>
+                                    <option>SUV</option>
+                                    <option>Truck</option>
+                                    <option>Van</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="twoCol">
+                            <div>
+                                <label for="rq_area">Location (Brampton area)</label>
+                                <input id="rq_area" name="area" placeholder="Ex: Mount Pleasant / Bramalea" required />
+                                <div class="hint">Service area is Brampton only for now.</div>
+                            </div>
+                            <div>
+                                <label for="rq_time">Preferred day/time</label>
+                                <input id="rq_time" name="preferred_time" placeholder="Ex: Saturday 2pm" />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="rq_notes">Notes (optional)</label>
+                            <textarea id="rq_notes" name="notes" placeholder="Anything we should know? (pet hair, stains, smell, etc.)"></textarea>
+                        </div>
+
+                        <button class="btn primary" type="submit">Submit request</button>
+                        <div class="small">After we publish on Netlify, submissions appear in your Netlify dashboard.</div>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <h3>Prefer calling or texting?</h3>
+                    <p class="muted" style="margin-top:6px">
+                        If you want the fastest response, call or text. Tell us your vehicle type, your Brampton area,
+                        and whether you want Quick Clean or Full Detail.
+                    </p>
+
+                    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px">
+                        <a class="btn primary" id="callMain" href="#">📞 Call main: <span id="phoneDisplayMain2"></span></a>
+                        <a class="btn" id="callAlt" href="#">📞 Alt: <span id="phoneDisplayAlt"></span></a>
+                    </div>
+
+                    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px">
+                        <a class="btn" id="textMain" href="#">💬 Text main</a>
+                        <a class="btn" id="textAlt" href="#">💬 Text alt</a>
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <h3>What to say for a fast quote</h3>
+                    <ul class="list">
+                        <li><span class="check">✓</span> Vehicle: sedan / SUV / truck</li>
+                        <li><span class="check">✓</span> Area in Brampton</li>
+                        <li><span class="check">✓</span> Service: Quick Clean or Full Detail</li>
+                        <li><span class="check">✓</span> Anything special: pet hair, stains, etc.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS + REVIEW FORM -->
+    <section id="reviews">
+        <div class="wrap">
+            <div class="sectionTitle">
+                <h2>Reviews</h2>
+                <div class="muted">Starter reviews for now — you’ll replace with real ones.</div>
+            </div>
+
+            <div class="grid3">
+                <div class="card">
+                    <div class="stars">★★★★★</div>
+                    <h3 style="margin-top:10px">“Looked brand new again.”</h3>
+                    <p class="muted" style="margin:10px 0 0">
+                        They came to my place, worked fast, and the inside was spotless. The little details were done properly.
+                        You can tell they actually care.
+                    </p>
+                    <div class="reviewMeta">
+                        <span class="reviewTag">Brampton</span>
+                        <span class="reviewTag">Full Detail</span>
+                    </div>
+                </div>
+
+                <div class="card" style="border-color: rgba(53,199,255,.30)">
+                    <div class="stars">★★★★★</div>
+                    <h3 style="margin-top:10px">“Best mobile clean I’ve had.”</h3>
+                    <p class="muted" style="margin:10px 0 0">
+                        Super respectful, explained everything, and the car smelled fresh without that strong chemical smell.
+                        I’m booking again.
+                    </p>
+                    <div class="reviewMeta">
+                        <span class="reviewTag">Interior</span>
+                        <span class="reviewTag">Fast booking</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="stars">★★★★★</div>
+                    <h3 style="margin-top:10px">“Worth it.”</h3>
+                    <p class="muted" style="margin:10px 0 0">
+                        I had stains and pet hair and didn’t think it would come out fully — but they got it done.
+                        Clean finish outside too.
+                    </p>
+                    <div class="reviewMeta">
+                        <span class="reviewTag">Pet hair</span>
+                        <span class="reviewTag">Repeat customer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid2" style="margin-top:14px">
+                <div class="card">
+                    <h3>Leave a review</h3>
+                    <p class="muted" style="margin-top:6px">
+                        Customers can leave a review here. You’ll approve it later (you’ll see submissions in Netlify).
+                    </p>
+
+                    <!-- Netlify Form: Reviews -->
+                    <form name="review" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                        <input type="hidden" name="form-name" value="review" />
+                        <p style="display:none">
+                            <label>Don’t fill this out: <input name="bot-field" /></label>
+                        </p>
+
+                        <div class="twoCol">
+                            <div>
+                                <label for="rv_name">Name</label>
+                                <input id="rv_name" name="name" placeholder="Your name" required />
+                            </div>
+                            <div>
+                                <label for="rv_rating">Rating</label>
+                                <select id="rv_rating" name="rating" required>
+                                    <option value="">Select…</option>
+                                    <option>★★★★★ (5)</option>
+                                    <option>★★★★☆ (4)</option>
+                                    <option>★★★☆☆ (3)</option>
+                                    <option>★★☆☆☆ (2)</option>
+                                    <option>★☆☆☆☆ (1)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="twoCol">
+                            <div>
+                                <label for="rv_service">Service</label>
+                                <select id="rv_service" name="service" required>
+                                    <option value="">Select…</option>
+                                    <option>Quick Clean</option>
+                                    <option>Full Detail (Deep Clean)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="rv_city">City</label>
+                                <input id="rv_city" name="city" value="Brampton" />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="rv_text">Your review</label>
+                            <textarea id="rv_text" name="review_text" placeholder="Tell people what you liked (quality, speed, respect, results)..." required></textarea>
+                        </div>
+
+                        <label style="display:flex; gap:10px; align-items:flex-start; color:var(--muted); font-weight:800">
+                            <input type="checkbox" name="permission_to_post" value="yes" style="width:auto; margin-top:3px" />
+                            I give permission for SAY DETAILING to post this review on the website.
+                        </label>
+
+                        <button class="btn primary" type="submit">Submit review</button>
+                        <div class="small">You’ll see these submissions in Netlify once published.</div>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <h3>About SAY DETAILING</h3>
+                    <p class="muted" style="margin-top:6px">
+                        SAY DETAILING started with three friends who were tired of seeing “quick washes” that didn’t actually feel clean.
+                        We built this with a simple mindset: listen first, deliver exactly what the customer wants, and do the details properly.
+                        <br><br>
+                        That’s where our slogan comes from: <b>You say it. We do it.</b>
+                        Whether you want a quick refresh or a full deep clean, our goal is for you to step into your car and instantly feel the difference.
+                    </p>
+
+                    <div class="divider"></div>
+
+                    <h3>Our standards</h3>
+                    <ul class="list">
+                        <li><span class="check">✓</span> Respectful & on-time</li>
+                        <li><span class="check">✓</span> Real attention to detail</li>
+                        <li><span class="check">✓</span> Honest, simple pricing</li>
+                        <li><span class="check">✓</span> Quality you can feel</li>
+                    </ul>
+
+                    <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+                        <a class="btn primary" id="callReviews" href="#">📞 Book now</a>
+                        <a class="btn" href="#beforeafter">See results</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="wrap">
+            <div class="sectionTitle">
+                <h2>Contact</h2>
+                <div class="muted">Call/text is fastest.</div>
+            </div>
+
+            <div class="grid2">
+                <div class="card">
+                    <h3>Phone</h3>
+                    <p class="muted" style="margin:0">Main: <b>(437) 929-3407</b></p>
+                    <p class="muted" style="margin:6px 0 0">Alt: <b>(437) 477-0646</b></p>
+
+                    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px">
+                        <a class="btn primary" id="callFooterMain" href="#">📞 Call main</a>
+                        <a class="btn" id="callFooterAlt" href="#">📞 Call alt</a>
+                    </div>
+
+                    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px">
+                        <a class="btn" id="textFooterMain" href="#">💬 Text main</a>
+                        <a class="btn" id="textFooterAlt" href="#">💬 Text alt</a>
+                    </div>
+
+                    <div class="divider"></div>
+                    <div class="small">Hours: 9am–9pm (edit anytime)</div>
+                </div>
+
+                <div class="card">
+                    <h3>Email</h3>
+                    <p class="muted" style="margin:0">ajhmobiledetailing@gmail.com</p>
+                    <div class="divider"></div>
+                    <h3>Service Area</h3>
+                    <p class="muted" style="margin:0">
+                        Brampton only for now. Expanding soon.
+                    </p>
+                    <div style="margin-top:14px">
+                        <a class="btn primary" href="#request">Request a wash</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="wrap">
+            <div style="display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; align-items:center">
+                <div>
+                    <b style="color:var(--text)">SAY DETAILING</b><br/>
+                    <span class="muted">© <span id="year"></span> • You say it. We do it.</span>
+                </div>
+                <div class="muted" style="font-weight:850">
+                    <a href="#top">Back to top ↑</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Call -->
+    <div class="stickyCall">
+        <a class="btn primary" id="callSticky" href="#">📞 Call SAY DETAILING</a>
+    </div>
+</main>
+
+<script>
+    // ====== CONTACT DETAILS ======
+    const mainPhoneTel = "+14379293407";
+    const mainPhoneDisplay = "(437) 929-3407";
+
+    const altPhoneTel = "+14374770646";
+    const altPhoneDisplay = "(437) 477-0646";
+
+    const businessEmail = "ajhmobiledetailing@gmail.com";
+    // ============================
+
+    // Call buttons (main)
+    const mainCallButtons = ["callTop","callHero","callCard","callPricing1","callPricing2","callMain","callReviews","callFooterMain","callSticky"];
+    mainCallButtons.forEach(id=>{
+      const el = document.getElementById(id);
+      if(el) el.href = `tel:${mainPhoneTel}`;
+    });
+
+    // Alt call buttons
+    const altCallButtons = ["callAlt","callFooterAlt"];
+    altCallButtons.forEach(id=>{
+      const el = document.getElementById(id);
+      if(el) el.href = `tel:${altPhoneTel}`;
+    });
+
+    // Phone display labels
+    const p1 = document.getElementById("phoneDisplayMain1");
+    const p2 = document.getElementById("phoneDisplayMain2");
+    const pAlt = document.getElementById("phoneDisplayAlt");
+    if (p1) p1.textContent = mainPhoneDisplay;
+    if (p2) p2.textContent = mainPhoneDisplay;
+    if (pAlt) pAlt.textContent = altPhoneDisplay;
+
+    // Text buttons
+    const smsBody = encodeURIComponent("Hi SAY DETAILING! I want to book a detailing. My vehicle is: _____. I'm located in Brampton: _____. Service I want: _____.");
+    const textMainIds = ["textMain","textFooterMain"];
+    const textAltIds = ["textAlt","textFooterAlt"];
+
+    textMainIds.forEach(id=>{
+      const el = document.getElementById(id);
+      if(el) el.href = `sms:${mainPhoneTel}?&body=${smsBody}`;
+    });
+
+    textAltIds.forEach(id=>{
+      const el = document.getElementById(id);
+      if(el) el.href = `sms:${altPhoneTel}?&body=${smsBody}`;
+    });
+
+    // Footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
